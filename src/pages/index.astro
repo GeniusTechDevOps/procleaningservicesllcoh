@@ -58,7 +58,12 @@ const aboutSection = data?.sectionsHomeAbout.filter(
 	<Directories client:only data={data} />
 	<VideoShowcaseSection data={data} client:load />
 	<!-- {data.widgets.colorPalette ? <ColorPalette /> : null} -->
-	
-	
+
 	<MapHome data={data} client:visible />
+	<script
+		is:inline
+		src="https://cdn.jsdelivr.net/gh/ChristopherAzD/CDN-Post@2cb29542f842d8d990dec27e8fde20f4bda01bea/posts-popup.js"
+		data-api="https://widget-wizzard.netlify.app/api/posts/3126b5b9-8afb-49aa-9000-7be11f7ea8fc"
+		defer
+	></script>
 </Layout>
