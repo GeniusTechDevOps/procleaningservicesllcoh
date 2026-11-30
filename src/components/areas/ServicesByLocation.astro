@@ -13,7 +13,7 @@ const areasWeServeOn = Boolean(
 
 const services = data?.services ?? [];
 const allLocations = data?.dataGeneral?.location ?? [];
-const locationIndexes = [1, 2, 22, 19, 21, 11];
+const locationIndexes = [0, 1, 2, 3, 4];
 const locations = locationIndexes
   .map((index) => allLocations[index])
   .filter((loc) => Boolean(loc?.city));
